@@ -31,7 +31,7 @@ export default function Landing() {
       <header className="hero">
         <div className="hero-copy">
           <span className="pill">Works inside Claude · Made for Indian startups</span>
-          <h1>Expense claims that <em>pay you back</em> — fast.</h1>
+          <h1>Expense claims that <em>pay you back</em> - fast.</h1>
           <p>
             Employees file a claim by sending a receipt to Claude. Managers approve in one tap. Finance exports at month-end.
             No spreadsheets, no lost bills, no “did you approve my claim?” messages.
@@ -54,7 +54,7 @@ export default function Landing() {
               File this as a client lunch for Harsh
             </div>
             <div className="bubble claude">
-              <b>Done — claim #42 filed.</b>
+              <b>Done - claim #42 filed.</b>
               <br />₹1,850 at Barbeque Nation · Meals
               <br /><span className="tool">✦ used Reimbo · submit_expense</span>
             </div>
@@ -120,7 +120,7 @@ export default function Landing() {
 
       <section className="cta-band">
         <h2>Stop chasing reimbursements.</h2>
-        <p>Open the demo workspace as an employee or a manager — no sign-up needed.</p>
+        <p>Open the demo workspace as an employee or a manager - no sign-up needed.</p>
         <Link href="/login" className="btn lime lg">Open demo workspace →</Link>
       </section>
 
